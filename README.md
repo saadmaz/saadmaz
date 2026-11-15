@@ -49,7 +49,7 @@ Outside of building, you'll often find me taking part in **hackathons, tech comm
 </p>
 
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="left">
   <img src="https://github-stats-extended.vercel.app/api?username=saadmaz&show_icons=true&theme=default" alt="Saad's GitHub stats" height="165"/>
