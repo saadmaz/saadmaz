@@ -61,11 +61,13 @@ Beyond development, I'm actively involved in **startup ventures, hackathons, tec
 
 ## GitHub activity
 
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=saadmaz&amp;show_icons=true&amp;theme=default&amp;card_width=420" alt="Saad Mazhar's GitHub statistics: stars, commits, pull requests, issues, contributions, and rank" width="420" height="195" />&nbsp;&nbsp;&nbsp;
-  <img src="https://streak-stats.demolab.com?user=saadmaz&amp;hide_border=true&amp;card_width=420" alt="GitHub contribution streak" width="420" height="195" />
-</p>
-
-<p align="left">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=saadmaz&amp;layout=compact&amp;card_width=320" alt="Most used programming languages on GitHub" height="195" />
-</p>
+<table align="center" cellpadding="8" cellspacing="0" border="0">
+  <tr>
+    <td><img src="https://github-stats-extended.vercel.app/api?username=saadmaz&amp;show_icons=true&amp;theme=default&amp;card_width=420" alt="Saad Mazhar's GitHub statistics: stars, commits, pull requests, issues, contributions, and rank" width="420" height="195" /></td>
+    <td><img src="https://streak-stats.demolab.com?user=saadmaz&amp;hide_border=true&amp;card_width=420" alt="GitHub contribution streak" width="420" height="195" /></td>
+  </tr>
+  <tr>
+    <td><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=saadmaz&amp;layout=compact&amp;card_width=320" alt="Most used programming languages on GitHub" width="320" height="195" /></td>
+    <td></td>
+  </tr>
+</table>
