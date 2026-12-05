@@ -1,71 +1,71 @@
-# Hi, I'm Saad Mazhar 👋
-
-An entrepreneur and Computer Science undergraduate passionate about building and exploring technology.
-
-My interests sit at the intersection of **software development, AI, blockchain, Web3, SaaS, and emerging technologies**. I enjoy turning ideas into real products, experimenting with new tech, and building solutions that solve actual problems.
-
-Outside of building, you'll often find me taking part in **hackathons, tech communities, and startup projects**.
-
-> *Stay curious. Build boldly. Keep moving forward.* 🚀
-
----
-
-
-### 🛠️ Tech & Tools
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt="Vue.js" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" alt="Vite" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" alt="Rust" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" alt="Firebase" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="Supabase" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" alt="Vercel" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/web3js/web3js-original.svg" alt="Web3.js" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" alt="Jest" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg" alt="Vitest" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" alt="Playwright" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" alt="IntelliJ IDEA" width="48" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" alt="Android Studio" width="48" height="48"/>
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="Saad Mazhar  -  ideas into useful software" width="100%" />
 </p>
 
-
-### GitHub Stats
-
-<p align="left">
-  <img src="https://github-stats-extended.vercel.app/api?username=saadmaz&show_icons=true&theme=default" alt="Saad's GitHub stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saadmaz" alt="Saad's GitHub streak" height="165"/>
+<p align="center">
+  <a href="https://www.saadmaz.com/"><img src="./assets/social-buttons/portfolio.svg" alt="Portfolio" width="117" height="40" /></a>&nbsp;
+  <a href="mailto:saadmazaa@gmail.com"><img src="./assets/social-buttons/email.svg" alt="Email" width="89" height="40" /></a>&nbsp;
+  <a href="https://linkedin.com/in/saadmaz/"><img src="./assets/social-buttons/linkedin.svg" alt="LinkedIn" width="110" height="40" /></a>&nbsp;
+  <a href="https://wa.me/94720135801"><img src="./assets/social-buttons/whatsapp.svg" alt="WhatsApp" width="110" height="40" /></a>&nbsp;
+  <a href="https://instagram.com/saaadmaz/"><img src="./assets/social-buttons/instagram.svg" alt="Instagram" width="117" height="40" /></a>&nbsp;
+  <a href="https://facebook.com/saadmazhar03"><img src="./assets/social-buttons/facebook.svg" alt="Facebook" width="110" height="40" /></a>&nbsp;
+  <a href="https://x.com/SaadMazhar_"><img src="./assets/social-buttons/x.svg" alt="X" width="60" height="40" /></a>&nbsp;
 </p>
-<p align="left">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=saadmaz&layout=compact" alt="Saad's most used languages" height="165"/>
+
+## A little about me
+
+An entrepreneur and software developer passionate about building meaningful products, exploring emerging technologies, and turning ideas into reality.
+
+My interests lie at the intersection of **software engineering, artificial intelligence, entrepreneurship, blockchain, Web3, and SaaS**. I enjoy experimenting with new technologies, developing practical solutions, and building products that address real-world challenges.
+
+Beyond development, I'm actively involved in **startup ventures, hackathons, tech communities, and exploring new opportunities at the intersection of business and technology**.
+
+> *Stay curious. Think bigger. Build things that matter.* 🚀
+
+## My toolkit
+
+<p align="center">
+  <img src="./assets/icons/javascript.svg" alt="JavaScript" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/typescript.svg" alt="TypeScript" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/python.svg" alt="Python" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/java.svg" alt="Java" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/rust.svg#gh-light-mode-only" alt="Rust" width="48" height="48" />  <img src="./assets/icons/rust-dark.svg#gh-dark-mode-only" alt="Rust in dark mode" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/html5.svg" alt="HTML5" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/css3.svg" alt="CSS3" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/react.svg" alt="React" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/nextjs.svg" alt="Next.js" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/vuejs.svg" alt="Vue.js" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/vitejs.svg" alt="Vite" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/nodejs.svg" alt="Node.js" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/express.svg#gh-light-mode-only" alt="Express" width="48" height="48" />  <img src="./assets/icons/express-dark.svg#gh-dark-mode-only" alt="Express in dark mode" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/web3js.svg" alt="Web3.js" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/mysql.svg" alt="MySQL" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/mongodb.svg" alt="MongoDB" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/firebase.svg" alt="Firebase" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/supabase.svg" alt="Supabase" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/aws.svg#gh-light-mode-only" alt="Amazon Web Services" width="48" height="48" />  <img src="./assets/icons/aws-dark.svg#gh-dark-mode-only" alt="Amazon Web Services in dark mode" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/vercel.svg#gh-light-mode-only" alt="Vercel" width="48" height="48" />  <img src="./assets/icons/vercel-dark.svg#gh-dark-mode-only" alt="Vercel in dark mode" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/docker.svg" alt="Docker" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/cloudflare.svg" alt="Cloudflare" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/github.svg#gh-light-mode-only" alt="GitHub" width="48" height="48" />  <img src="./assets/icons/github-dark.svg#gh-dark-mode-only" alt="GitHub in dark mode" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/jupyter.svg" alt="Jupyter" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/figma.svg" alt="Figma" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/postman.svg" alt="Postman" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/jest.svg" alt="Jest" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/vitest.svg" alt="Vitest" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/playwright.svg" alt="Playwright" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/vscode.svg" alt="Visual Studio Code" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/intellij.svg" alt="IntelliJ IDEA" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/androidstudio.svg" alt="Android Studio" width="48" height="48" />
 </p>
 
-### 🌐 Get in touch
+## GitHub activity
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white)](https://www.saadmaz.com/)&nbsp;&nbsp;
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saadmazaa@gmail.com)&nbsp;&nbsp;
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/94720135801)&nbsp;&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4=)](https://linkedin.com/in/saadmaz/)&nbsp;&nbsp;
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/saaadmaz/)&nbsp;&nbsp;
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/saadmazhar03)&nbsp;&nbsp;
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/SaadMazhar_)
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=saadmaz&amp;show_icons=true&amp;theme=default" alt="Saad Mazhar's GitHub statistics: stars, commits, pull requests, issues, contributions, and rank" height="195" />
+  <img src="https://streak-stats.demolab.com?user=saadmaz&amp;hide_border=true" alt="GitHub contribution streak" height="195" />
+</p>
 
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=saadmaz&amp;layout=compact" alt="Most used programming languages on GitHub" height="195" />
+</p>

@@ -1,0 +1,33 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071A2B"/>
+      <stop offset="0.55" stop-color="#102B46"/>
+      <stop offset="1" stop-color="#241C46"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="85" y1="0" x2="695" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#53E0C1"/><stop offset="1" stop-color="#8A7CFF"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#B9D5F5" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+  <circle cx="1050" cy="55" r="180" fill="#7B61FF" fill-opacity=".12"/>
+  <circle cx="1100" cy="325" r="190" fill="#37D6B0" fill-opacity=".09"/>
+  <path d="M805 75h275M805 99h180M805 123h230" stroke="#B7D4F4" stroke-opacity=".14" stroke-width="2" stroke-linecap="round"/>
+  <rect x="82" y="69" width="8" height="205" rx="4" fill="url(#accent)"/>
+  <text x="118" y="112" fill="#75E6CE" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">SAAD MAZHAR  /  DEVELOPER &amp; BUILDER</text>
+  <text x="112" y="190" fill="#F4F8FF" font-family="Segoe UI, Arial, sans-serif" font-size="62" font-weight="750" letter-spacing="-2">Ideas into useful</text>
+  <text x="112" y="260" fill="#F4F8FF" font-family="Segoe UI, Arial, sans-serif" font-size="62" font-weight="750" letter-spacing="-2">software. <tspan fill="#72E0C7">⚡</tspan></text>
+  <text x="116" y="308" fill="#B7C9DE" font-family="Segoe UI, Arial, sans-serif" font-size="20">Computer Science undergraduate · Entrepreneur · Curious by default</text>
+  <g transform="translate(902 168)" stroke="#8CE9D5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".8">
+    <path d="m0 25 24-24 24 24-24 24L0 25Z"/>
+    <path d="m55 25 24-24 24 24-24 24-24-24Z" opacity=".7"/>
+    <path d="m27 72 24-24 24 24-24 24-24-24Z" opacity=".5"/>
+  </g>
+  <circle cx="1087" cy="260" r="5" fill="#75E6CE"/>
+  <circle cx="1111" cy="260" r="5" fill="#8A7CFF"/>
+  <circle cx="1135" cy="260" r="5" fill="#F4F8FF" fill-opacity=".6"/>
+</svg>
