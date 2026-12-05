@@ -67,5 +67,5 @@ Beyond development, I'm actively involved in **startup ventures, hackathons, tec
 </p>
 
 <p align="left">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=saadmaz&amp;layout=compact&amp;card_width=320" alt="Most used programming languages on GitHub" width="320" height="195" />
+  &emsp;&emsp;&emsp;&ensp;<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=saadmaz&amp;layout=compact&amp;card_width=320" alt="Most used programming languages on GitHub" width="320" height="195" />
 </p>
