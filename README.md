@@ -64,6 +64,6 @@ Beyond development, I'm actively involved in **startup ventures, hackathons, tec
   <img src="https://streak-stats.demolab.com?user=saadmaz&amp;hide_border=true&amp;card_width=360" alt="GitHub contribution streak" width="360" height="195" />
 </p>
 
-<p align="left">
+<!-- <p align="left">
   &emsp;&emsp;&emsp;&ensp;<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=saadmaz&amp;layout=compact&amp;card_width=320" alt="Most used programming languages on GitHub" width="320" height="195" />
-</p>
+</p> -->
