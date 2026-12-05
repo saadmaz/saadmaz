@@ -55,8 +55,6 @@ Beyond development, I'm actively involved in **startup ventures, hackathons, tec
   <img src="./assets/icons/vitest.svg" alt="Vitest" width="48" height="48" />&nbsp;
   <img src="./assets/icons/playwright.svg" alt="Playwright" width="48" height="48" />&nbsp;
   <img src="./assets/icons/vscode.svg" alt="Visual Studio Code" width="48" height="48" />&nbsp;
-  <img src="./assets/icons/intellij.svg" alt="IntelliJ IDEA" width="48" height="48" />&nbsp;
-  <img src="./assets/icons/androidstudio.svg" alt="Android Studio" width="48" height="48" />
 </p>
 
 ## GitHub activity
