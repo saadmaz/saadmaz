@@ -61,10 +61,10 @@ Beyond development, I'm actively involved in **startup ventures, hackathons, tec
 
 ## GitHub activity
 
-<table align="center" cellpadding="8" cellspacing="0" border="0">
+<table align="center" cellpadding="4" cellspacing="0" border="0">
   <tr>
-    <td><img src="https://github-stats-extended.vercel.app/api?username=saadmaz&amp;show_icons=true&amp;theme=default&amp;card_width=420" alt="Saad Mazhar's GitHub statistics: stars, commits, pull requests, issues, contributions, and rank" width="420" height="195" /></td>
-    <td><img src="https://streak-stats.demolab.com?user=saadmaz&amp;hide_border=true&amp;card_width=420" alt="GitHub contribution streak" width="420" height="195" /></td>
+    <td><img src="https://github-stats-extended.vercel.app/api?username=saadmaz&amp;show_icons=true&amp;theme=default&amp;card_width=360" alt="Saad Mazhar's GitHub statistics: stars, commits, pull requests, issues, contributions, and rank" width="360" height="195" /></td>
+    <td><img src="https://streak-stats.demolab.com?user=saadmaz&amp;hide_border=true&amp;card_width=360" alt="GitHub contribution streak" width="360" height="195" /></td>
   </tr>
   <tr>
     <td><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=saadmaz&amp;layout=compact&amp;card_width=320" alt="Most used programming languages on GitHub" width="320" height="195" /></td>
