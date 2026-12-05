@@ -62,10 +62,10 @@ Beyond development, I'm actively involved in **startup ventures, hackathons, tec
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=saadmaz&amp;show_icons=true&amp;theme=default" alt="Saad Mazhar's GitHub statistics: stars, commits, pull requests, issues, contributions, and rank" height="195" />
+  <img src="https://github-stats-extended.vercel.app/api?username=saadmaz&amp;show_icons=true&amp;theme=default" alt="Saad Mazhar's GitHub statistics: stars, commits, pull requests, issues, contributions, and rank" height="195" />&nbsp;&nbsp;
   <img src="https://streak-stats.demolab.com?user=saadmaz&amp;hide_border=true" alt="GitHub contribution streak" height="195" />
 </p>
 
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=saadmaz&amp;layout=compact" alt="Most used programming languages on GitHub" height="195" />
+<p align="left">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=saadmaz&amp;layout=compact&amp;card_width=320" alt="Most used programming languages on GitHub" height="195" />
 </p>
