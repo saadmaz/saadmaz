@@ -60,8 +60,14 @@ Beyond development, I'm actively involved in **startup ventures, hackathons, tec
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=saadmaz&amp;show_icons=true&amp;theme=default&amp;card_width=360" alt="Saad Mazhar's GitHub statistics: stars, commits, pull requests, issues, contributions, and rank" width="360" height="195" />&nbsp;&nbsp;
-  <img src="https://streak-stats.demolab.com?user=saadmaz&amp;hide_border=true&amp;card_width=360" alt="GitHub contribution streak" width="360" height="195" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=saadmaz&amp;show_icons=true&amp;hide_border=true&amp;card_width=450&amp;theme=github_dark" />
+    <img src="https://github-stats-extended.vercel.app/api?username=saadmaz&amp;show_icons=true&amp;hide_border=true&amp;card_width=450&amp;theme=default" alt="Saad Mazhar's GitHub statistics: stars, commits, pull requests, issues, contributions, and rank" width="410" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=saadmaz&amp;hide_border=true&amp;card_width=450&amp;card_height=195&amp;theme=github-dark-blue" />
+    <img src="https://streak-stats.demolab.com?user=saadmaz&amp;hide_border=true&amp;card_width=450&amp;card_height=195&amp;theme=default" alt="GitHub contribution streak" width="410" />
+  </picture>
 </p>
 
 <!-- <p align="left">
